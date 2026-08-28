@@ -1,0 +1,6 @@
+langchain-core
+langchain-groq
+pydantic
+requests
+pytest
+pytest-cov
