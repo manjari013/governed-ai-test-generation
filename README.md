@@ -2,7 +2,7 @@
 
 Two portfolio projects demonstrating the same underlying thesis: **AI can meaningfully accelerate automotive validation work, but only if governance — traceability, human review, and honest verification of safety-critical content — is built into the pipeline, not bolted on after.**
 
-This repo reflects a career arc: 11 years of automotive infotainment/cluster validation (manual test design → automation ownership → validation architecture), now extended into AI-augmented QA. The two projects below are the evidence for that extension, not just a claim on a resume.
+This repo reflects a career arc: 10+ years of automotive infotainment/cluster validation (manual test design → automation ownership → validation architecture), now extended into AI-augmented QA. The two projects below are the evidence for that extension, not just a claim on a resume.
 
 ## Projects
 
